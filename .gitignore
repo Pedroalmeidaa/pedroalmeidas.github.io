@@ -1,2 +1,6 @@
 .claude/settings.local.json
 assets/thumbs/optimized/
+.claude/launch.json
+# documentos pessoais (contêm telefone) — nunca publicar
+CV*.pdf
+*.pdf
