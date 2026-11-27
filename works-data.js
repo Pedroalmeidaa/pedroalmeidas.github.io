@@ -1,10 +1,10 @@
 window.WORKS = [
   {
     id: 1,
-    title: 'Canal da Hotmart no Youtube',
+    title: 'Canal da Hotmart no YouTube',
     cat: 'Produção de conteúdo',
     year: '2025',
-    client: 'Youtube Hotmart',
+    client: 'YouTube Hotmart',
     role: 'Direção e pós-produção',
     agency: 'Time interno Hotmart',
     color: '#0d140f',
@@ -140,10 +140,10 @@ window.WORKS = [
   },
   {
     id: 7,
-    title: 'Curso de Marketing no Youtube da Hotmart',
+    title: 'Curso de Marketing no YouTube da Hotmart',
     cat: 'Produção de conteúdo',
     year: '2025',
-    client: 'Youtube Hotmart',
+    client: 'YouTube Hotmart',
     role: 'Estrutura editorial e Coordenador de produção',
     agency: 'Time interno Hotmart',
     color: '#0d140f',
